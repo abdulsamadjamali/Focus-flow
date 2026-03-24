@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow - Modern To-Do List",
+  "description": "A sleek, responsive task management application with local persistence, filtering, and dark mode.",
+  "requestFramePermissions": []
+}
